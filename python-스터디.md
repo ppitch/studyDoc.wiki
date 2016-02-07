@@ -13,3 +13,5 @@
 
 
 ## Python Doc
+
+[파이썬을시작하며](https://github.com/ppitch/studyDoc/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9D%84-%EC%8B%9C%EC%9E%91%ED%95%98%EB%A9%B0)
