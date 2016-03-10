@@ -6,6 +6,7 @@
 ## 참고링크
 - [한글튜토리얼](https://go-tour-kr.appspot.com/#1) 튜토리얼이 참 잘되어 있습니다. 한글은 물론 여러가지 언어로 지원됩니다.
 - [한국 사용자그룹 GDG](https://plus.google.com/u/0/communities/115721275599816202991)
+- [안전한 서비스 구현](http://blog.remotty.com/blog/2015/08/15/golangeuro-anjeonhan-seobiseu-mandeulgi)
 
 
 ## 시작하기
