@@ -10,4 +10,5 @@
 ## 진행활동
 
 * [파이썬 스터디](https://github.com/ppitch/studyDoc/wiki/python-%EC%8A%A4%ED%84%B0%EB%94%94) [완료]
-* [go 스터디](https://github.com/ppitch/studyDoc/wiki/go%EC%8A%A4%ED%84%B0%EB%94%94)[진행중]
+* [go 스터디](https://github.com/ppitch/studyDoc/wiki/go%EC%8A%A4%ED%84%B0%EB%94%94)[완료]
+* 서버 개발자가 하는 안드로이드 스터디 [킥오프] 
