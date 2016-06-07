@@ -11,4 +11,4 @@
 
 * [파이썬 스터디](https://github.com/ppitch/studyDoc/wiki/python-%EC%8A%A4%ED%84%B0%EB%94%94) [완료]
 * [go 스터디](https://github.com/ppitch/studyDoc/wiki/go%EC%8A%A4%ED%84%B0%EB%94%94)[완료]
-* 서버 개발자가 하는 안드로이드 스터디 [킥오프] 
+* [서버 개발자가 하는 안드로이드 스터디] (https://github.com/ppitch/studyDoc/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%8A%A4%ED%84%B0%EB%94%94) 
